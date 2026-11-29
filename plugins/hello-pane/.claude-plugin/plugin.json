@@ -1,0 +1,6 @@
+{
+  "name": "hello-pane",
+  "version": "0.1.0",
+  "description": "Smoke test: /hello opens a small pane. No MCP, no dependencies.",
+  "author": { "name": "Eduardo Cruz", "url": "https://eduardocruz.com" }
+}

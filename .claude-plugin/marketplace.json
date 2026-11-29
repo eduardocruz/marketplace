@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Plugins by Eduardo Cruz — tooling for founders whose AI agents do the building.",
-    "version": "0.7.5"
+    "version": "0.7.6"
   },
   "plugins": [
     {
@@ -64,6 +64,22 @@
         "url": "https://eduardocruz.com"
       },
       "homepage": "https://github.com/eduardocruz/throughline-console"
+    },
+    {
+      "name": "hello-pane",
+      "source": "./plugins/hello-pane",
+      "description": "Smoke test for mods: /hello opens a small pane. No MCP, no dependencies.",
+      "version": "0.1.0",
+      "category": "development",
+      "author": {
+        "name": "Eduardo Cruz",
+        "url": "https://eduardocruz.com"
+      },
+      "keywords": [
+        "mod",
+        "pane",
+        "test"
+      ]
     }
   ]
 }
