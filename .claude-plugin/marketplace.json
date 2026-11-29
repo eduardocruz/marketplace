@@ -58,7 +58,12 @@
         "throughline",
         "pane",
         "action-items"
-      ]
+      ],
+      "author": {
+        "name": "Eduardo Cruz",
+        "url": "https://eduardocruz.com"
+      },
+      "homepage": "https://github.com/eduardocruz/throughline-console"
     }
   ]
 }
