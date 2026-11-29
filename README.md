@@ -21,6 +21,17 @@ account, no dependencies.
 
 Source and documentation: [eduardocruz/throughline](https://github.com/eduardocruz/throughline)
 
+### throughline-console
+
+Your Throughline pending-work queue in a pane beside the chat. Works in the
+terminal and in the desktop app's Code tab.
+
+```
+/plugin install throughline-console@eduardocruz-marketplace
+```
+
+Source and documentation: [eduardocruz/throughline-console](https://github.com/eduardocruz/throughline-console)
+
 ## Releasing
 
 Each plugin lives in its own repository; this one only holds the catalogue, and
