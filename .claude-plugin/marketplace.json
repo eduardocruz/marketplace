@@ -5,8 +5,8 @@
     "url": "https://eduardocruz.com"
   },
   "metadata": {
-    "description": "Plugins by Eduardo Cruz \u2014 tooling for founders whose AI agents do the building.",
-    "version": "0.7.4"
+    "description": "Plugins by Eduardo Cruz — tooling for founders whose AI agents do the building.",
+    "version": "0.7.5"
   },
   "plugins": [
     {
@@ -16,7 +16,7 @@
         "url": "https://github.com/eduardocruz/throughline.git",
         "sha": "e3d77fb174774124074c87147b42707bc9176f6e"
       },
-      "description": "Give your AI agent the context it is missing about your business: the week goal it should judge work against, and what is open and on whom. Plus a 10-check diagnosis of your repo. Runs on your machine \u2014 no account.",
+      "description": "Give your AI agent the context it is missing about your business: the week goal it should judge work against, and what is open and on whom. Plus a 10-check diagnosis of your repo. Runs on your machine — no account.",
       "version": "0.6.0",
       "category": "productivity",
       "keywords": [
@@ -42,6 +42,22 @@
         "validator",
         "digitalocean",
         "pane"
+      ]
+    },
+    {
+      "name": "throughline-console",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/eduardocruz/throughline-console.git",
+        "sha": "aebd6eddddf42685f875b497794327f49d1c0ce0"
+      },
+      "description": "Your Throughline pending-work queue in a pane beside the chat: conversations, action items in lanes, one-press triage. Works in the terminal and the desktop app.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": [
+        "throughline",
+        "pane",
+        "action-items"
       ]
     }
   ]
